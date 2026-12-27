@@ -1,5 +1,5 @@
 {% set name = "domdf-python-tools" %}
-{% set version = "3.11.0" %}
+{% set version = "3.11.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/domdf_python_tools-{{ version }}.tar.gz
-  sha256: 518ac47b27a799a72b01377f21588e41550a59918c25a74fb55fc7d15fbb2434
+  sha256: 5c011fbd891cc6fdc47445fdc7cea56a0b0bd2c93bf68d8d0e6317bc1542e529
 
 build:
   noarch: python
